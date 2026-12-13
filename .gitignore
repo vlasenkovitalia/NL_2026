@@ -1,0 +1,14 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Rust
+target/
+
+# Video recordings
+output/
+*.mp4
+*.mkv
