@@ -1,0 +1,5 @@
+docs/readme.txt
+src/main.lua
+images/photo.jpg
+COM0.txt
+LPT10.txt

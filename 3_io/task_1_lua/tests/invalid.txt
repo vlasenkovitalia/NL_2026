@@ -1,0 +1,13 @@
+bad?.txt
+AUX.txt
+folder/COM1.log
+name.
+name 
+Docs/Readme.txt
+docs/README.TXT
+file
+FILE/child.txt
+Dir/child.txt
+dir
+../escape.txt
+кириллица.txt
