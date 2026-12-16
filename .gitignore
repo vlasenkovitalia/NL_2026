@@ -12,3 +12,6 @@ target/
 output/
 *.mp4
 *.mkv
+
+# Ada Language Server
+.als/
