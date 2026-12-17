@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="NL_2026">
+  <wpt lat="1" lon="2"/>
+  <rte><rtept lat="3" lon="4"/></rte>
+  <trk><name>Test</name><trkseg>
+    <trkpt lat="59.33" lon="18.06"><ele>12.5</ele><time>2026-01-01T10:00:00Z</time></trkpt>
+    <trkpt lat="59.34" lon="18.07"><time>2026-01-01T10:01:00Z</time></trkpt>
+  </trkseg><trkseg>
+    <trkpt lat="59.35" lon="18.08"><ele>-2</ele></trkpt>
+  </trkseg></trk>
+  <trk><trkseg><trkpt lat="-10" lon="-20"/></trkseg></trk>
+</gpx>
