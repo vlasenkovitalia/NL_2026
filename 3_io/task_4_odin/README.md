@@ -36,4 +36,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tests/test.ps1
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1--XV1D5QHeHKke8rjjQR-ohQ0dKe-Ky8/view?usp=sharing
