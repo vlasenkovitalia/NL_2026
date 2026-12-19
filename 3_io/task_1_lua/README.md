@@ -36,4 +36,4 @@ lua src/main.lua --test
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1Fw86FGXaqoYzW4TfUeWOx-Wr6j44dp-X/view?usp=sharing
