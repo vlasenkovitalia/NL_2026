@@ -58,4 +58,4 @@ java -jar output/main.jar --test
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после загрузки видео в облако.
+https://drive.google.com/file/d/1FkT048ROB2HTO-pnWN-4EM9prpUC6-Kp/view?usp=sharing
