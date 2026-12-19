@@ -40,4 +40,4 @@ ghc -O2 -Wall -outputdir output -o output/decode.exe src/Main.hs
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи видео.
+https://drive.google.com/file/d/1uUtmlzHAySwkT_Bxw_bjACaREA15Sg9K/view?usp=sharing
