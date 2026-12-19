@@ -29,4 +29,4 @@ julia src/main.jl --test
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1PhUKjfdbfVCKpgCE_1KN4Dn5cM8kqBjF/view?usp=sharing
