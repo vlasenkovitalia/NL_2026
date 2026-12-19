@@ -31,4 +31,4 @@ racket src/main.scm 8 15 3 7
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи видео.
+https://drive.google.com/file/d/1kkD_0zESOnPhNTRuE-O-4_-chirPd60d/view?usp=sharing
