@@ -44,4 +44,4 @@ BANANA
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1EJyIvN0PWDpAYf0r7PVV-8zuc20fyS-c/view?usp=sharing
