@@ -30,4 +30,4 @@ CSV UTF-8 без заголовка: непустая прямоугольная
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1_Wn7tU1TySZcmraPED9rP59rdSiYZtgI/view?usp=sharing
