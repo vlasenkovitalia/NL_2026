@@ -49,4 +49,4 @@ fc.exe /b tests/no_exif.jpg output/unchanged.jpg
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1RM617Eotc02AWN-5abG3ji98hLuGfe3v/view?usp=sharing
