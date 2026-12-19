@@ -39,4 +39,4 @@ gnatmake -gnat2012 -O2 -D output -o output/armstrong.exe src/main.adb
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи видео.
+https://drive.google.com/file/d/1Lcxyu6qPq0wJqLze-e5z-kyk2j6NEjOs/view?usp=sharing
