@@ -27,4 +27,4 @@ GPX 1.1 с пространством имён `http://www.topografix.com/GPX/1/
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1R0ui_OmKkT9kAYD41yCeEfx7KK95XR62/view?usp=sharing
