@@ -43,4 +43,4 @@ Palindrome: abcba
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1_dg-26UYLXRqW90NZalab9C3-zHhhBPa/view?usp=sharing
