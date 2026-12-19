@@ -31,4 +31,4 @@ UTF-8 PGN в экспортном формате: один тег на стро�
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после записи.
+https://drive.google.com/file/d/1TnGVvI_SYBdRsXuIEWR21PL1MOs6p1Do/view?usp=sharing
