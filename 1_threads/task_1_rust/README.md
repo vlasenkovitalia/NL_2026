@@ -55,4 +55,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\benchmark.ps1
 
 ## Видеодемонстрация
 
-Ссылка будет добавлена после загрузки видео в облако.
+https://drive.google.com/file/d/1dlQ3z1Gnd1SINWMOZ8yePB42qEY_gvlF/view?usp=sharing
